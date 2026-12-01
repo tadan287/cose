@@ -24,7 +24,8 @@ https://aktasari.pages.dev/ion26/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/T
 #KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/vplus/vplusid.mpd?url=EG_d2xz2v5wuvgur6&id=997ce8767b604fae9fce05379b3b8b3a&ch=0001&type=drm
 https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/index.mpd
 
-#EXTINF:-1 tvg-id="RCTI.id" tvg-name="RCTI" group-title="Indonesia Channels",RCTI indovision
+#EXTINF:-1 tvg-id="RCTI.id" tvg-name="RCTI",RCTI indovision
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://103.165.207.108:8000/play/a00e/index.m3u8
 
 #EXTINF:-1,RCTI
@@ -147,6 +148,7 @@ https://r-plus.sedotcw3.workers.dev/index.m3u8?id=inews
 https://d3b0v7fggu5zwm.cloudfront.net/out/v1/9e9aba7068ca4c7f8a73381bef5f8742/index.mpd
 
 #EXTINF:-1,SCTV (indovision)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://103.165.207.108:8000/play/a00b/index.m3u8
 
 #EXTINF:-1,SCTV Vidio
@@ -215,6 +217,7 @@ https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
 https://d2tjypxxy769fn.cloudfront.net/out/v1/e930be336fed49e6b26a7554e113f7a4/index.mpd
 
 #EXTINF:-1,Indosiar (indovision)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 http://103.165.207.108:8000/play/a00c/index.m3u8
 
 #EXTINF:-1,Indosiar vidio
