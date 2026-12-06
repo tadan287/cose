@@ -1,21 +1,237 @@
 #EXTM3U
-#EXTINF:-1,Unknown 5
+#EXTINF:-1,RCTI HD
 https://astatv.karaa.web.id/api/s/6.m3u8
 
-#EXTINF:-1,Unknown 9
+#EXTINF:-1,GTV HD
 https://astatv.karaa.web.id/api/s/10.m3u8
 
-#EXTINF:-1,Unknown 11
+#EXTINF:-1,INEWS 
+https://astatv.karaa.web.id/api/s/5106.m3u8
+
+#EXTINF:-1,BERITA SATU 
+https://astatv.karaa.web.id/api/s/5474.m3u8
+
+#EXTINF:-1,SCTV 
+https://astatv.karaa.web.id/api/s/871.m3u8
+
+#EXTINF:-1,INDOSIAR
+https://astatv.karaa.web.id/api/s/1053.m3u8
+
+#EXTINF:-1,TVONE HD
 https://astatv.karaa.web.id/api/s/12.m3u8
 
-#EXTINF:-1,Unknown 13
+#EXTINF:-1,METROTV HD
 https://astatv.karaa.web.id/api/s/14.m3u8
 
-#EXTINF:-1,Unknown 16
+#EXTINF:-1,MDTV
+https://astatv.karaa.web.id/api/s/2831.m3u8
+
+#EXTINF:-1,TVRI WORLD
 https://astatv.karaa.web.id/api/s/17.m3u8
 
-#EXTINF:-1,Unknown 17
+#EXTINF:-1,KOMPASTV HD
 https://astatv.karaa.web.id/api/s/18.m3u8
+
+#EXTINF:-1,MOJI HD
+https://astatv.karaa.web.id/api/s/950.m3u8
+
+#EXTINF:-1,STARATV
+https://astatv.karaa.web.id/api/s/5470.m3u8
+
+#EXTINF:-1,SATELIT TV
+https://astatv.karaa.web.id/api/s/5471.m3u8
+
+#EXTINF:-1,BTV
+https://astatv.karaa.web.id/api/s/28.m3u8
+
+#EXTINF:-1,NUSANTARATV NEWS
+https://astatv.karaa.web.id/api/s/30.m3u8
+
+#EXTINF:-1,JTV
+https://astatv.karaa.web.id/api/s/24.m3u8
+
+#EXTINF:-1,GARUDATV HD
+https://astatv.karaa.web.id/api/s/65.m3u8
+
+#EXTINF:-1,JOWO 
+https://astatv.karaa.web.id/api/s/2669.m3u8
+
+#EXTINF:-1,JOWO 
+https://astatv.karaa.web.id/api/s/5490.m3u8
+
+#EXTINF:-1,KSTV
+https://astatv.karaa.web.id/api/s/2642.m3u8
+
+#EXTINF:-1,DHOHOTV
+https://astatv.karaa.web.id/api/s/2648.m3u8
+
+#EXTINF:-1,TABALONG TV
+https://astatv.karaa.web.id/api/s/2649.m3u8
+
+#EXTINF:-1,BUNGOTV
+https://astatv.karaa.web.id/api/s/2651.m3u8
+
+#EXTINF:-1,RODJATV HD
+https://astatv.karaa.web.id/api/s/110.m3u8
+
+#EXTINF:-1,TV9
+https://astatv.karaa.web.id/api/s/155.m3u8
+
+#EXTINF:-1,BANDUNG TV
+https://astatv.karaa.web.id/api/s/156.m3u8
+
+#EXTINF:-1,RCTV
+https://astatv.karaa.web.id/api/s/158.m3u8
+
+#EXTINF:-1,NBA TV
+https://astatv.karaa.web.id/api/s/477.m3u8
+
+#EXTINF:-1,Unknown 547
+https://astatv.karaa.web.id/api/s/548.m3u8
+
+#EXTINF:-1,TVRI
+https://astatv.karaa.web.id/api/s/588.m3u8
+
+#EXTINF:-1,TVRI JAKARTA
+https://astatv.karaa.web.id/api/s/589.m3u8
+
+#EXTINF:-1,TVRI 590
+https://astatv.karaa.web.id/api/s/591.m3u8
+
+#EXTINF:-1,TVRI BALI
+https://astatv.karaa.web.id/api/s/592.m3u8
+
+#EXTINF:-1,TVRI BILITUNG
+https://astatv.karaa.web.id/api/s/593.m3u8
+
+#EXTINF:-1,TVRI BENGKULU
+https://astatv.karaa.web.id/api/s/594.m3u8
+
+#EXTINF:-1,TVRI SULAWESI
+https://astatv.karaa.web.id/api/s/595.m3u8
+
+#EXTINF:-1,TVRI JAWA BARAT
+https://astatv.karaa.web.id/api/s/596.m3u8
+
+#EXTINF:-1,TVRI JAMBI
+https://astatv.karaa.web.id/api/s/597.m3u8
+
+#EXTINF:-1,TVRI JAWA TENGAH
+https://astatv.karaa.web.id/api/s/598.m3u8
+
+#EXTINF:-1,TVRI JATIM
+https://astatv.karaa.web.id/api/s/599.m3u8
+
+#EXTINF:-1,TVRI KALBAR
+https://astatv.karaa.web.id/api/s/600.m3u8
+
+#EXTINF:-1,TVRI KALSEL
+https://astatv.karaa.web.id/api/s/601.m3u8
+
+#EXTINF:-1,TVRI KALTENG
+https://astatv.karaa.web.id/api/s/602.m3u8
+
+#EXTINF:-1,TVRI SAMARINDA
+https://astatv.karaa.web.id/api/s/603.m3u8
+
+#EXTINF:-1,TVRI LAMPUNG
+https://astatv.karaa.web.id/api/s/604.m3u8
+
+#EXTINF:-1,TVRI ACEH
+https://astatv.karaa.web.id/api/s/605.m3u8
+
+#EXTINF:-1,TVRI NTB
+https://astatv.karaa.web.id/api/s/606.m3u8
+
+#EXTINF:-1,TVRI NTT
+https://astatv.karaa.web.id/api/s/607.m3u8
+
+#EXTINF:-1,TVRI WORLD
+https://astatv.karaa.web.id/api/s/608.m3u8
+
+#EXTINF:-1,TVRI RIAU
+https://astatv.karaa.web.id/api/s/609.m3u8
+
+#EXTINF:-1,TVRI SULBAR
+https://astatv.karaa.web.id/api/s/610.m3u8
+
+#EXTINF:-1,TVRI SULTENG
+https://astatv.karaa.web.id/api/s/611.m3u8
+
+#EXTINF:-1,Unknown 612
+https://astatv.karaa.web.id/api/s/613.m3u8
+
+#EXTINF:-1,TVRI SUMBAR
+https://astatv.karaa.web.id/api/s/614.m3u8
+
+#EXTINF:-1,TVRI WORLD
+https://astatv.karaa.web.id/api/s/615.m3u8
+
+#EXTINF:-1,TVRI SUMUT
+https://astatv.karaa.web.id/api/s/616.m3u8
+
+#EXTINF:-1,TVRI YOGYAJARTA
+https://astatv.karaa.web.id/api/s/617.m3u8
+
+#EXTINF:-1,TVRI WORLD
+https://astatv.karaa.web.id/api/s/618.m3u8
+
+#EXTINF:-1,MAKAH 
+https://astatv.karaa.web.id/api/s/2712.m3u8
+
+#EXTINF:-1,SAUDI ARABIA
+https://astatv.karaa.web.id/api/s/2713.m3u8
+
+#EXTINF:-1,NHK NEWS
+https://astatv.karaa.web.id/api/s/5475.m3u8
+
+#EXTINF:-1,TV5 MONDE
+https://astatv.karaa.web.id/api/s/5476.m3u8
+
+#EXTINF:-1,NEWS 
+https://astatv.karaa.web.id/api/s/5477.m3u8
+
+#EXTINF:-1,Unknown 5479
+https://astatv.karaa.web.id/api/s/5480.m3u8
+
+#EXTINF:-1,DNS SHOWBIZ
+https://astatv.karaa.web.id/api/s/5481.m3u8
+
+#EXTINF:-1,FRANCE 24
+https://astatv.karaa.web.id/api/s/5482.m3u8
+
+#EXTINF:-1,CGTN
+https://astatv.karaa.web.id/api/s/5483.m3u8
+
+#EXTINF:-1,CGTN
+https://astatv.karaa.web.id/api/s/5489.m3u8
+
+#EXTINF:-1,DNS KNOWLEDGE
+https://astatv.karaa.web.id/api/s/5485.m3u8
+
+#EXTINF:-1,DISCIVERY ARB
+https://astatv.karaa.web.id/api/s/2715.m3u8
+
+#EXTINF:-1,HBO
+https://astatv.karaa.web.id/api/s/956.m3u8
+
+#EXTINF:-1,ANIMAX JPN 1090
+https://astatv.karaa.web.id/api/s/1091.m3u8
+
+#EXTINF:-1,CARTOON NETWORK
+https://astatv.karaa.web.id/api/s/1092.m3u8
+
+#EXTINF:-1,DISCOVERY HD
+https://astatv.karaa.web.id/api/s/1157.m3u8
+
+#EXTINF:-1,ANIMAL PLANET
+https://astatv.karaa.web.id/api/s/2667.m3u8
+
+#EXTINF:-1,LOVE & NATURE
+https://astatv.karaa.web.id/api/s/1082.m3u8
+
+#EXTINF:-1,SCRIPPS NEWS
+https://astatv.karaa.web.id/api/s/1084.m3u8
 
 #EXTINF:-1,Unknown 20
 https://astatv.karaa.web.id/api/s/21.m3u8
@@ -23,58 +239,43 @@ https://astatv.karaa.web.id/api/s/21.m3u8
 #EXTINF:-1,Unknown 22
 https://astatv.karaa.web.id/api/s/23.m3u8
 
-#EXTINF:-1,Unknown 23
-https://astatv.karaa.web.id/api/s/24.m3u8
-
-#EXTINF:-1,Unknown 25
+#EXTINF:-1,CNN INTERNATIONAL
 https://astatv.karaa.web.id/api/s/26.m3u8
 
 #EXTINF:-1,Unknown 26
 https://astatv.karaa.web.id/api/s/27.m3u8
 
-#EXTINF:-1,Unknown 27
-https://astatv.karaa.web.id/api/s/28.m3u8
-
-#EXTINF:-1,Unknown 29
-https://astatv.karaa.web.id/api/s/30.m3u8
-
-#EXTINF:-1,Unknown 38
+#EXTINF:-1,REDBULL TV
 https://astatv.karaa.web.id/api/s/39.m3u8
 
-#EXTINF:-1,Unknown 58
+#EXTINF:-1,REALMADRID TV
 https://astatv.karaa.web.id/api/s/59.m3u8
 
-#EXTINF:-1,Unknown 64
-https://astatv.karaa.web.id/api/s/65.m3u8
-
-#EXTINF:-1,Unknown 76
+#EXTINF:-1,ALJAZERATV
 https://astatv.karaa.web.id/api/s/77.m3u8
 
 #EXTINF:-1,Unknown 83
 https://astatv.karaa.web.id/api/s/84.m3u8
 
-#EXTINF:-1,Unknown 91
+#EXTINF:-1,BEIN SPORTS XTRA HD
 https://astatv.karaa.web.id/api/s/92.m3u8
 
-#EXTINF:-1,Unknown 99
+#EXTINF:-1,ASTRO AWANI
 https://astatv.karaa.web.id/api/s/100.m3u8
 
-#EXTINF:-1,Unknown 103
+#EXTINF:-1,TV1 MALAYSIA
 https://astatv.karaa.web.id/api/s/104.m3u8
 
 #EXTINF:-1,Unknown 104
 https://astatv.karaa.web.id/api/s/105.m3u8
 
-#EXTINF:-1,Unknown 109
-https://astatv.karaa.web.id/api/s/110.m3u8
-
-#EXTINF:-1,Unknown 112
+#EXTINF:-1,ARIRANG KOREA
 https://astatv.karaa.web.id/api/s/113.m3u8
 
-#EXTINF:-1,Unknown 115
+#EXTINF:-1,EBSI
 https://astatv.karaa.web.id/api/s/116.m3u8
 
-#EXTINF:-1,Unknown 116
+#EXTINF:-1,EBS+2
 https://astatv.karaa.web.id/api/s/117.m3u8
 
 #EXTINF:-1,Unknown 118
@@ -83,25 +284,16 @@ https://astatv.karaa.web.id/api/s/119.m3u8
 #EXTINF:-1,Unknown 151
 https://astatv.karaa.web.id/api/s/152.m3u8
 
-#EXTINF:-1,Unknown 154
-https://astatv.karaa.web.id/api/s/155.m3u8
-
-#EXTINF:-1,Unknown 155
-https://astatv.karaa.web.id/api/s/156.m3u8
-
-#EXTINF:-1,Unknown 157
-https://astatv.karaa.web.id/api/s/158.m3u8
-
-#EXTINF:-1,Unknown 169
+#EXTINF:-1,CINERAMA
 https://astatv.karaa.web.id/api/s/170.m3u8
 
-#EXTINF:-1,Unknown 215
+#EXTINF:-1,KANAL 1
 https://astatv.karaa.web.id/api/s/216.m3u8
 
-#EXTINF:-1,Unknown 249
+#EXTINF:-1,MUTV
 https://astatv.karaa.web.id/api/s/250.m3u8
 
-#EXTINF:-1,Unknown 297
+#EXTINF:-1,DOHATV
 https://astatv.karaa.web.id/api/s/298.m3u8
 
 #EXTINF:-1,Unknown 300
@@ -119,10 +311,10 @@ https://astatv.karaa.web.id/api/s/305.m3u8
 #EXTINF:-1,Unknown 305
 https://astatv.karaa.web.id/api/s/306.m3u8
 
-#EXTINF:-1,Unknown 311
+#EXTINF:-1,MOVIE 311
 https://astatv.karaa.web.id/api/s/312.m3u8
 
-#EXTINF:-1,Unknown 312
+#EXTINF:-1,MOVIE 312
 https://astatv.karaa.web.id/api/s/313.m3u8
 
 #EXTINF:-1,Unknown 313
@@ -158,13 +350,13 @@ https://astatv.karaa.web.id/api/s/334.m3u8
 #EXTINF:-1,Unknown 334
 https://astatv.karaa.web.id/api/s/335.m3u8
 
-#EXTINF:-1,Unknown 336
+#EXTINF:-1,TOON
 https://astatv.karaa.web.id/api/s/337.m3u8
 
 #EXTINF:-1,Unknown 339
 https://astatv.karaa.web.id/api/s/340.m3u8
 
-#EXTINF:-1,Unknown 340
+#EXTINF:-1,TRAVEKING 340
 https://astatv.karaa.web.id/api/s/341.m3u8
 
 #EXTINF:-1,Unknown 341
@@ -176,10 +368,10 @@ https://astatv.karaa.web.id/api/s/374.m3u8
 #EXTINF:-1,Unknown 397
 https://astatv.karaa.web.id/api/s/398.m3u8
 
-#EXTINF:-1,Unknown 398
+#EXTINF:-1,MAGAZINE 398
 https://astatv.karaa.web.id/api/s/399.m3u8
 
-#EXTINF:-1,Unknown 400
+#EXTINF:-1,MATERNI 400
 https://astatv.karaa.web.id/api/s/401.m3u8
 
 #EXTINF:-1,Unknown 401
@@ -209,110 +401,17 @@ https://astatv.karaa.web.id/api/s/425.m3u8
 #EXTINF:-1,Unknown 426
 https://astatv.karaa.web.id/api/s/427.m3u8
 
-#EXTINF:-1,Unknown 428
+#EXTINF:-1,MOVE NBN 428
 https://astatv.karaa.web.id/api/s/429.m3u8
 
 #EXTINF:-1,Unknown 429
 https://astatv.karaa.web.id/api/s/430.m3u8
 
-#EXTINF:-1,Unknown 450
+#EXTINF:-1,KOREA MUSIC 450
 https://astatv.karaa.web.id/api/s/451.m3u8
 
-#EXTINF:-1,Unknown 451
+#EXTINF:-1,KFN
 https://astatv.karaa.web.id/api/s/452.m3u8
-
-#EXTINF:-1,Unknown 476
-https://astatv.karaa.web.id/api/s/477.m3u8
-
-#EXTINF:-1,Unknown 547
-https://astatv.karaa.web.id/api/s/548.m3u8
-
-#EXTINF:-1,Unknown 587
-https://astatv.karaa.web.id/api/s/588.m3u8
-
-#EXTINF:-1,Unknown 588
-https://astatv.karaa.web.id/api/s/589.m3u8
-
-#EXTINF:-1,Unknown 590
-https://astatv.karaa.web.id/api/s/591.m3u8
-
-#EXTINF:-1,Unknown 591
-https://astatv.karaa.web.id/api/s/592.m3u8
-
-#EXTINF:-1,Unknown 592
-https://astatv.karaa.web.id/api/s/593.m3u8
-
-#EXTINF:-1,Unknown 593
-https://astatv.karaa.web.id/api/s/594.m3u8
-
-#EXTINF:-1,Unknown 594
-https://astatv.karaa.web.id/api/s/595.m3u8
-
-#EXTINF:-1,Unknown 595
-https://astatv.karaa.web.id/api/s/596.m3u8
-
-#EXTINF:-1,Unknown 596
-https://astatv.karaa.web.id/api/s/597.m3u8
-
-#EXTINF:-1,Unknown 597
-https://astatv.karaa.web.id/api/s/598.m3u8
-
-#EXTINF:-1,Unknown 598
-https://astatv.karaa.web.id/api/s/599.m3u8
-
-#EXTINF:-1,Unknown 599
-https://astatv.karaa.web.id/api/s/600.m3u8
-
-#EXTINF:-1,Unknown 600
-https://astatv.karaa.web.id/api/s/601.m3u8
-
-#EXTINF:-1,Unknown 601
-https://astatv.karaa.web.id/api/s/602.m3u8
-
-#EXTINF:-1,Unknown 602
-https://astatv.karaa.web.id/api/s/603.m3u8
-
-#EXTINF:-1,Unknown 603
-https://astatv.karaa.web.id/api/s/604.m3u8
-
-#EXTINF:-1,Unknown 604
-https://astatv.karaa.web.id/api/s/605.m3u8
-
-#EXTINF:-1,Unknown 605
-https://astatv.karaa.web.id/api/s/606.m3u8
-
-#EXTINF:-1,Unknown 606
-https://astatv.karaa.web.id/api/s/607.m3u8
-
-#EXTINF:-1,Unknown 607
-https://astatv.karaa.web.id/api/s/608.m3u8
-
-#EXTINF:-1,Unknown 608
-https://astatv.karaa.web.id/api/s/609.m3u8
-
-#EXTINF:-1,Unknown 609
-https://astatv.karaa.web.id/api/s/610.m3u8
-
-#EXTINF:-1,Unknown 610
-https://astatv.karaa.web.id/api/s/611.m3u8
-
-#EXTINF:-1,Unknown 612
-https://astatv.karaa.web.id/api/s/613.m3u8
-
-#EXTINF:-1,Unknown 613
-https://astatv.karaa.web.id/api/s/614.m3u8
-
-#EXTINF:-1,Unknown 614
-https://astatv.karaa.web.id/api/s/615.m3u8
-
-#EXTINF:-1,Unknown 615
-https://astatv.karaa.web.id/api/s/616.m3u8
-
-#EXTINF:-1,Unknown 616
-https://astatv.karaa.web.id/api/s/617.m3u8
-
-#EXTINF:-1,Unknown 617
-https://astatv.karaa.web.id/api/s/618.m3u8
 
 #EXTINF:-1,Unknown 618
 https://astatv.karaa.web.id/api/s/619.m3u8
@@ -326,7 +425,7 @@ https://astatv.karaa.web.id/api/s/622.m3u8
 #EXTINF:-1,Unknown 622
 https://astatv.karaa.web.id/api/s/623.m3u8
 
-#EXTINF:-1,Unknown 624
+#EXTINF:-1,ALWAYS FUNNY
 https://astatv.karaa.web.id/api/s/625.m3u8
 
 #EXTINF:-1,Unknown 627
@@ -347,24 +446,6 @@ https://astatv.karaa.web.id/api/s/724.m3u8
 #EXTINF:-1,Unknown 724
 https://astatv.karaa.web.id/api/s/725.m3u8
 
-#EXTINF:-1,Unknown 870
-https://astatv.karaa.web.id/api/s/871.m3u8
-
-#EXTINF:-1,Unknown 949
-https://astatv.karaa.web.id/api/s/950.m3u8
-
-#EXTINF:-1,Unknown 955
-https://astatv.karaa.web.id/api/s/956.m3u8
-
-#EXTINF:-1,Unknown 1052
-https://astatv.karaa.web.id/api/s/1053.m3u8
-
-#EXTINF:-1,Unknown 1081
-https://astatv.karaa.web.id/api/s/1082.m3u8
-
-#EXTINF:-1,Unknown 1083
-https://astatv.karaa.web.id/api/s/1084.m3u8
-
 #EXTINF:-1,Unknown 1084
 https://astatv.karaa.web.id/api/s/1085.m3u8
 
@@ -383,12 +464,6 @@ https://astatv.karaa.web.id/api/s/1089.m3u8
 #EXTINF:-1,Unknown 1089
 https://astatv.karaa.web.id/api/s/1090.m3u8
 
-#EXTINF:-1,Unknown 1090
-https://astatv.karaa.web.id/api/s/1091.m3u8
-
-#EXTINF:-1,Unknown 1091
-https://astatv.karaa.web.id/api/s/1092.m3u8
-
 #EXTINF:-1,Unknown 1092
 https://astatv.karaa.web.id/api/s/1093.m3u8
 
@@ -398,77 +473,46 @@ https://astatv.karaa.web.id/api/s/1094.m3u8
 #EXTINF:-1,Unknown 1094
 https://astatv.karaa.web.id/api/s/1095.m3u8
 
-#EXTINF:-1,Unknown 1128
+#EXTINF:-1,LIGA ARAB 1128
 https://astatv.karaa.web.id/api/s/1129.m3u8
 
-#EXTINF:-1,Unknown 1129
+#EXTINF:-1,LIGA ARAB 1129
 https://astatv.karaa.web.id/api/s/1130.m3u8
 
-#EXTINF:-1,Unknown 1156
-https://astatv.karaa.web.id/api/s/1157.m3u8
-
-#EXTINF:-1,Unknown 2641
-https://astatv.karaa.web.id/api/s/2642.m3u8
-
-#EXTINF:-1,Unknown 2647
-https://astatv.karaa.web.id/api/s/2648.m3u8
-
-#EXTINF:-1,Unknown 2648
-https://astatv.karaa.web.id/api/s/2649.m3u8
-
-#EXTINF:-1,Unknown 2650
-https://astatv.karaa.web.id/api/s/2651.m3u8
-
-#EXTINF:-1,Unknown 2666
-https://astatv.karaa.web.id/api/s/2667.m3u8
-
-#EXTINF:-1,Unknown 2668
-https://astatv.karaa.web.id/api/s/2669.m3u8
-
-#EXTINF:-1,Unknown 2704
+#EXTINF:-1,CGN JPN
 https://astatv.karaa.web.id/api/s/2705.m3u8
 
-#EXTINF:-1,Unknown 2705
+#EXTINF:-1,NHK WORLD JPN
 https://astatv.karaa.web.id/api/s/2706.m3u8
 
-#EXTINF:-1,Unknown 2706
+#EXTINF:-1,GSTV
 https://astatv.karaa.web.id/api/s/2707.m3u8
 
-#EXTINF:-1,Unknown 2707
+#EXTINF:-1,NEWS ARB 2707
 https://astatv.karaa.web.id/api/s/2708.m3u8
 
-#EXTINF:-1,Unknown 2708
+#EXTINF:-1,NEWS ARB 2708
 https://astatv.karaa.web.id/api/s/2709.m3u8
 
-#EXTINF:-1,Unknown 2709
+#EXTINF:-1,NEWS 2709
 https://astatv.karaa.web.id/api/s/2710.m3u8
 
-#EXTINF:-1,Unknown 2710
+#EXTINF:-1,MUSIC ARB 2710
 https://astatv.karaa.web.id/api/s/2711.m3u8
 
-#EXTINF:-1,Unknown 2711
-https://astatv.karaa.web.id/api/s/2712.m3u8
 
-#EXTINF:-1,Unknown 2712
-https://astatv.karaa.web.id/api/s/2713.m3u8
 
-#EXTINF:-1,Unknown 2714
-https://astatv.karaa.web.id/api/s/2715.m3u8
-
-#EXTINF:-1,Unknown 2715
+#EXTINF:-1,DUBAI 2715
 https://astatv.karaa.web.id/api/s/2716.m3u8
 
-#EXTINF:-1,Unknown 2716
+#EXTINF:-1,NEWS DUBAI 2716
 https://astatv.karaa.web.id/api/s/2717.m3u8
 
-#EXTINF:-1,Unknown 2717
+#EXTINF:-1,NEWS 2717
 https://astatv.karaa.web.id/api/s/2718.m3u8
 
-#EXTINF:-1,Unknown 2718
+#EXTINF:-1,MUSIC KIDS ARB 2718
 https://astatv.karaa.web.id/api/s/2719.m3u8
-
-#EXTINF:-1,Unknown 2830
-https://astatv.karaa.web.id/api/s/2831.m3u8
 
 #EXTINF:-1,Unknown 3007
 https://astatv.karaa.web.id/api/s/3008.m3u8
@@ -485,16 +529,16 @@ https://astatv.karaa.web.id/api/s/3014.m3u8
 #EXTINF:-1,Unknown 3015
 https://astatv.karaa.web.id/api/s/3016.m3u8
 
-#EXTINF:-1,Unknown 3016
+#EXTINF:-1,MEWS 24 
 https://astatv.karaa.web.id/api/s/3017.m3u8
 
-#EXTINF:-1,Unknown 3017
+#EXTINF:-1,NEWS 24
 https://astatv.karaa.web.id/api/s/3018.m3u8
 
 #EXTINF:-1,Unknown 3018
 https://astatv.karaa.web.id/api/s/3019.m3u8
 
-#EXTINF:-1,Unknown 3019
+#EXTINF:-1,MUSIC MAAH TV
 https://astatv.karaa.web.id/api/s/3020.m3u8
 
 #EXTINF:-1,Unknown 3024
@@ -521,83 +565,45 @@ https://astatv.karaa.web.id/api/s/3589.m3u8
 #EXTINF:-1,Unknown 4443
 https://astatv.karaa.web.id/api/s/4444.m3u8
 
-#EXTINF:-1,Unknown 5105
-https://astatv.karaa.web.id/api/s/5106.m3u8
 
 #EXTINF:-1,Unknown 5196
 https://astatv.karaa.web.id/api/s/5197.m3u8
 
-#EXTINF:-1,Unknown 5206
+#EXTINF:-1,T SPORT
 https://astatv.karaa.web.id/api/s/5207.m3u8
 
-#EXTINF:-1,Unknown 5391
+#EXTINF:-1,TENNIS
 https://astatv.karaa.web.id/api/s/5392.m3u8
 
 #EXTINF:-1,Unknown 5395
 https://astatv.karaa.web.id/api/s/5396.m3u8
 
-#EXTINF:-1,Unknown 5397
+#EXTINF:-1,FIFA+ 
 https://astatv.karaa.web.id/api/s/5398.m3u8
 
-#EXTINF:-1,Unknown 5399
+#EXTINF:-1,REALMADRID
 https://astatv.karaa.web.id/api/s/5400.m3u8
 
-#EXTINF:-1,Unknown 5420
+#EXTINF:-1,NBEATEN
 https://astatv.karaa.web.id/api/s/5421.m3u8
 
-#EXTINF:-1,Unknown 5427
+#EXTINF:-1,BEIN SPORT XTRA
 https://astatv.karaa.web.id/api/s/5428.m3u8
 
-#EXTINF:-1,Unknown 5428
+#EXTINF:-1,BARCA TV
 https://astatv.karaa.web.id/api/s/5429.m3u8
 
-#EXTINF:-1,Unknown 5430
+#EXTINF:-1,ACTION MOVIES
 https://astatv.karaa.web.id/api/s/5431.m3u8
 
-#EXTINF:-1,Unknown 5433
+#EXTINF:-1,FX 
 https://astatv.karaa.web.id/api/s/5434.m3u8
 
-#EXTINF:-1,Unknown 5469
-https://astatv.karaa.web.id/api/s/5470.m3u8
 
-#EXTINF:-1,Unknown 5470
-https://astatv.karaa.web.id/api/s/5471.m3u8
 
-#EXTINF:-1,Unknown 5473
-https://astatv.karaa.web.id/api/s/5474.m3u8
 
-#EXTINF:-1,Unknown 5474
-https://astatv.karaa.web.id/api/s/5475.m3u8
-
-#EXTINF:-1,Unknown 5475
-https://astatv.karaa.web.id/api/s/5476.m3u8
-
-#EXTINF:-1,Unknown 5476
-https://astatv.karaa.web.id/api/s/5477.m3u8
-
-#EXTINF:-1,Unknown 5479
-https://astatv.karaa.web.id/api/s/5480.m3u8
-
-#EXTINF:-1,Unknown 5480
-https://astatv.karaa.web.id/api/s/5481.m3u8
-
-#EXTINF:-1,Unknown 5481
-https://astatv.karaa.web.id/api/s/5482.m3u8
-
-#EXTINF:-1,Unknown 5482
-https://astatv.karaa.web.id/api/s/5483.m3u8
-
-#EXTINF:-1,Unknown 5484
-https://astatv.karaa.web.id/api/s/5485.m3u8
-
-#EXTINF:-1,Unknown 5485
+#EXTINF:-1,NET TV
 https://astatv.karaa.web.id/api/s/5486.m3u8
-
-#EXTINF:-1,Unknown 5488
-https://astatv.karaa.web.id/api/s/5489.m3u8
-
-#EXTINF:-1,Unknown 5489
-https://astatv.karaa.web.id/api/s/5490.m3u8
 
 #EXTINF:-1,Unknown 5493
 https://astatv.karaa.web.id/api/s/5494.m3u8
@@ -4229,16 +4235,16 @@ https://astatv.karaa.web.id/api/s/7092.m3u8
 #EXTINF:-1,Unknown 7092
 https://astatv.karaa.web.id/api/s/7093.m3u8
 
-#EXTINF:-1,Unknown 7093
+#EXTINF:-1,SPORT 5 GOLD
 https://astatv.karaa.web.id/api/s/7094.m3u8
 
-#EXTINF:-1,Unknown 7094
+#EXTINF:-1,SPORT 5
 https://astatv.karaa.web.id/api/s/7095.m3u8
 
-#EXTINF:-1,Unknown 7095
+#EXTINF:-1,SPORT 5 MAX
 https://astatv.karaa.web.id/api/s/7096.m3u8
 
-#EXTINF:-1,Unknown 7096
+#EXTINF:-1,SPORT 5PLUS 
 https://astatv.karaa.web.id/api/s/7097.m3u8
 
 #EXTINF:-1,Unknown 7097
@@ -4265,7 +4271,7 @@ https://astatv.karaa.web.id/api/s/7104.m3u8
 #EXTINF:-1,Unknown 7104
 https://astatv.karaa.web.id/api/s/7105.m3u8
 
-#EXTINF:-1,Unknown 7105
+#EXTINF:-1,NINJA WARIOR
 https://astatv.karaa.web.id/api/s/7106.m3u8
 
 #EXTINF:-1,Unknown 7107
@@ -4280,28 +4286,28 @@ https://astatv.karaa.web.id/api/s/7110.m3u8
 #EXTINF:-1,Unknown 7110
 https://astatv.karaa.web.id/api/s/7111.m3u8
 
-#EXTINF:-1,Unknown 7111
+#EXTINF:-1,BEIN SPORT XTRA
 https://astatv.karaa.web.id/api/s/7112.m3u8
 
-#EXTINF:-1,Unknown 7112
+#EXTINF:-1,RUBY SPORT
 https://astatv.karaa.web.id/api/s/7113.m3u8
 
-#EXTINF:-1,Unknown 7113
+#EXTINF:-1,SPORT 7113
 https://astatv.karaa.web.id/api/s/7114.m3u8
 
-#EXTINF:-1,Unknown 7114
+#EXTINF:-1,BICOLOR+PREMIUM
 https://astatv.karaa.web.id/api/s/7115.m3u8
 
-#EXTINF:-1,Unknown 7115
+#EXTINF:-1,LA BOLA
 https://astatv.karaa.web.id/api/s/7116.m3u8
 
-#EXTINF:-1,Unknown 7116
+#EXTINF:-1,BICOLOR PREMIUM
 https://astatv.karaa.web.id/api/s/7117.m3u8
 
-#EXTINF:-1,Unknown 7118
+#EXTINF:-1,SPORT 7118
 https://astatv.karaa.web.id/api/s/7119.m3u8
 
-#EXTINF:-1,Unknown 7119
+#EXTINF:-1,CANAL+GOLF
 https://astatv.karaa.web.id/api/s/7120.m3u8
 
 #EXTINF:-1,Unknown 7120
@@ -4310,100 +4316,100 @@ https://astatv.karaa.web.id/api/s/7121.m3u8
 #EXTINF:-1,Unknown 7122
 https://astatv.karaa.web.id/api/s/7123.m3u8
 
-#EXTINF:-1,Unknown 7125
+#EXTINF:-1,CRICKET
 https://astatv.karaa.web.id/api/s/7126.m3u8
 
-#EXTINF:-1,Unknown 7126
+#EXTINF:-1,CRTV CHILE
 https://astatv.karaa.web.id/api/s/7127.m3u8
 
-#EXTINF:-1,Unknown 7127
+#EXTINF:-1,DAZN COMBzt
 https://astatv.karaa.web.id/api/s/7128.m3u8
 
-#EXTINF:-1,Unknown 7128
+#EXTINF:-1,DSPORT INDIA 
 https://astatv.karaa.web.id/api/s/7129.m3u8
 
-#EXTINF:-1,Unknown 7129
+#EXTINF:-1,VTV1 MYANMAR
 https://astatv.karaa.web.id/api/s/7130.m3u8
 
-#EXTINF:-1,Unknown 7130
+#EXTINF:-1,DKN SPORT
 https://astatv.karaa.web.id/api/s/7131.m3u8
 
-#EXTINF:-1,Unknown 7132
+#EXTINF:-1,DOGEBALL SPORT
 https://astatv.karaa.web.id/api/s/7133.m3u8
 
-#EXTINF:-1,Unknown 7134
+#EXTINF:-1,ESPORTMAX
 https://astatv.karaa.web.id/api/s/7135.m3u8
 
-#EXTINF:-1,Unknown 7137
+#EXTINF:-1,EUROVISION SPORT
 https://astatv.karaa.web.id/api/s/7138.m3u8
 
-#EXTINF:-1,Unknown 7138
+#EXTINF:-1,FAST&FUB BOX HD
 https://astatv.karaa.web.id/api/s/7139.m3u8
 
-#EXTINF:-1,Unknown 7139
+#EXTINF:-1,BALLA
 https://astatv.karaa.web.id/api/s/7140.m3u8
 
-#EXTINF:-1,Unknown 7140
+#EXTINF:-1,FIFA +
 https://astatv.karaa.web.id/api/s/7141.m3u8
 
-#EXTINF:-1,Unknown 7141
+#EXTINF:-1,FIHT BOX HD
 https://astatv.karaa.web.id/api/s/7142.m3u8
 
 #EXTINF:-1,Unknown 7142
 https://astatv.karaa.web.id/api/s/7143.m3u8
 
-#EXTINF:-1,Unknown 7143
+#EXTINF:-1,BOXING SPORT
 https://astatv.karaa.web.id/api/s/7144.m3u8
 
-#EXTINF:-1,Unknown 7144
+#EXTINF:-1,FLO SPORT
 https://astatv.karaa.web.id/api/s/7145.m3u8
 
-#EXTINF:-1,Unknown 7145
+#EXTINF:-1,JOSS SPORT
 https://astatv.karaa.web.id/api/s/7146.m3u8
 
-#EXTINF:-1,Unknown 7146
+#EXTINF:-1,FOX SPORT 503 HD
 https://astatv.karaa.web.id/api/s/7147.m3u8
 
-#EXTINF:-1,Unknown 7147
+#EXTINF:-1,FTF SPORT
 https://astatv.karaa.web.id/api/s/7148.m3u8
 
-#EXTINF:-1,Unknown 7148
+#EXTINF:-1,MOVIE FTV HD
 https://astatv.karaa.web.id/api/s/7149.m3u8
 
 #EXTINF:-1,Unknown 7149
 https://astatv.karaa.web.id/api/s/7150.m3u8
 
-#EXTINF:-1,Unknown 7150
+#EXTINF:-1,FUELTV SPORT
 https://astatv.karaa.web.id/api/s/7151.m3u8
 
 #EXTINF:-1,Unknown 7151
 https://astatv.karaa.web.id/api/s/7152.m3u8
 
-#EXTINF:-1,Unknown 7152
+#EXTINF:-1,BYLT
 https://astatv.karaa.web.id/api/s/7153.m3u8
 
-#EXTINF:-1,Unknown 7153
+#EXTINF:-1,GLORY 
 https://astatv.karaa.web.id/api/s/7154.m3u8
 
-#EXTINF:-1,Unknown 7154
+#EXTINF:-1,GOLF
 https://astatv.karaa.web.id/api/s/7155.m3u8
 
-#EXTINF:-1,Unknown 7155
+#EXTINF:-1,UFC 2
 https://astatv.karaa.web.id/api/s/7156.m3u8
 
-#EXTINF:-1,Unknown 7156
+#EXTINF:-1,HBCU GO SPORT
 https://astatv.karaa.web.id/api/s/7157.m3u8
 
-#EXTINF:-1,Unknown 7157
+#EXTINF:-1,HORSE TV
 https://astatv.karaa.web.id/api/s/7158.m3u8
 
-#EXTINF:-1,Unknown 7158
+#EXTINF:-1,HT SPORT
 https://astatv.karaa.web.id/api/s/7159.m3u8
 
-#EXTINF:-1,Unknown 7159
+#EXTINF:-1,FOOT BALL
 https://astatv.karaa.web.id/api/s/7160.m3u8
 
-#EXTINF:-1,Unknown 7161
+#EXTINF:-1,AYM SPORT BOXING
 https://astatv.karaa.web.id/api/s/7162.m3u8
 
 #EXTINF:-1,Unknown 7162
@@ -4412,10 +4418,10 @@ https://astatv.karaa.web.id/api/s/7163.m3u8
 #EXTINF:-1,Unknown 7163
 https://astatv.karaa.web.id/api/s/7164.m3u8
 
-#EXTINF:-1,Unknown 7164
+#EXTINF:-1,LACAROSETV
 https://astatv.karaa.web.id/api/s/7165.m3u8
 
-#EXTINF:-1,Unknown 7165
+#EXTINF:-1,LAZIO TV
 https://astatv.karaa.web.id/api/s/7166.m3u8
 
 #EXTINF:-1,Unknown 7166
@@ -4427,37 +4433,37 @@ https://astatv.karaa.web.id/api/s/7168.m3u8
 #EXTINF:-1,Unknown 7168
 https://astatv.karaa.web.id/api/s/7169.m3u8
 
-#EXTINF:-1,Unknown 7169
+#EXTINF:-1,MORTHAN SPORT
 https://astatv.karaa.web.id/api/s/7170.m3u8
 
-#EXTINF:-1,Unknown 7170
+#EXTINF:-1,MNB SPORT
 https://astatv.karaa.web.id/api/s/7171.m3u8
 
-#EXTINF:-1,Unknown 7171
+#EXTINF:-1,HORSE SPORT
 https://astatv.karaa.web.id/api/s/7172.m3u8
 
-#EXTINF:-1,Unknown 7172
+#EXTINF:-1,MRTV SPORT
 https://astatv.karaa.web.id/api/s/7173.m3u8
 
 #EXTINF:-1,Unknown 7173
 https://astatv.karaa.web.id/api/s/7174.m3u8
 
-#EXTINF:-1,Unknown 7174
+#EXTINF:-1,NAUTICAL CHANNEL
 https://astatv.karaa.web.id/api/s/7175.m3u8
 
-#EXTINF:-1,Unknown 7175
+#EXTINF:-1,ATENA SPORT
 https://astatv.karaa.web.id/api/s/7176.m3u8
 
-#EXTINF:-1,Unknown 7176
+#EXTINF:-1,FOX NFL
 https://astatv.karaa.web.id/api/s/7177.m3u8
 
-#EXTINF:-1,Unknown 7177
+#EXTINF:-1,NFL
 https://astatv.karaa.web.id/api/s/7178.m3u8
 
 #EXTINF:-1,Unknown 7178
 https://astatv.karaa.web.id/api/s/7179.m3u8
 
-#EXTINF:-1,Unknown 7179
+#EXTINF:-1,EL CACIO SPORT
 https://astatv.karaa.web.id/api/s/7180.m3u8
 
 #EXTINF:-1,Unknown 7180
@@ -4469,97 +4475,97 @@ https://astatv.karaa.web.id/api/s/7183.m3u8
 #EXTINF:-1,Unknown 7184
 https://astatv.karaa.web.id/api/s/7185.m3u8
 
-#EXTINF:-1,Unknown 7185
+#EXTINF:-1,FIGHT
 https://astatv.karaa.web.id/api/s/7186.m3u8
 
-#EXTINF:-1,Unknown 7186
+#EXTINF:-1,PICKE BALL
 https://astatv.karaa.web.id/api/s/7187.m3u8
 
 #EXTINF:-1,Unknown 7187
 https://astatv.karaa.web.id/api/s/7188.m3u8
 
-#EXTINF:-1,Unknown 7188
+#EXTINF:-1,EUROPEAN LEAGUE
 https://astatv.karaa.web.id/api/s/7189.m3u8
 
 #EXTINF:-1,Unknown 7190
 https://astatv.karaa.web.id/api/s/7191.m3u8
 
-#EXTINF:-1,Unknown 7191
+#EXTINF:-1,R RACER
 https://astatv.karaa.web.id/api/s/7192.m3u8
 
-#EXTINF:-1,Unknown 7193
+#EXTINF:-1,RRACER
 https://astatv.karaa.web.id/api/s/7194.m3u8
 
-#EXTINF:-1,Unknown 7194
+#EXTINF:-1,SPORTIVA
 https://astatv.karaa.web.id/api/s/7195.m3u8
 
-#EXTINF:-1,Unknown 7196
+#EXTINF:-1,RNTV SPORT
 https://astatv.karaa.web.id/api/s/7197.m3u8
 
-#EXTINF:-1,Unknown 7197
+#EXTINF:-1,SPORT DOG
 https://astatv.karaa.web.id/api/s/7198.m3u8
 
-#EXTINF:-1,Unknown 7199
+#EXTINF:-1,WORLD PRO SKI
 https://astatv.karaa.web.id/api/s/7200.m3u8
 
-#EXTINF:-1,Unknown 7200
+#EXTINF:-1,SPORT1
 https://astatv.karaa.web.id/api/s/7201.m3u8
 
 #EXTINF:-1,Unknown 7201
 https://astatv.karaa.web.id/api/s/7202.m3u8
 
-#EXTINF:-1,Unknown 7202
+#EXTINF:-1,SPORT DIRETA
 https://astatv.karaa.web.id/api/s/7203.m3u8
 
-#EXTINF:-1,Unknown 7203
+#EXTINF:-1,SOLOCALSIO SPORT
 https://astatv.karaa.web.id/api/s/7204.m3u8
 
-#EXTINF:-1,Unknown 7204
+#EXTINF:-1,MOTORSPORT
 https://astatv.karaa.web.id/api/s/7205.m3u8
 
-#EXTINF:-1,Unknown 7205
+#EXTINF:-1,SPORT 
 https://astatv.karaa.web.id/api/s/7206.m3u8
 
-#EXTINF:-1,Unknown 7206
+#EXTINF:-1,SPORT TOTAL
 https://astatv.karaa.web.id/api/s/7207.m3u8
 
-#EXTINF:-1,Unknown 7207
+#EXTINF:-1,UFC
 https://astatv.karaa.web.id/api/s/7208.m3u8
 
-#EXTINF:-1,Unknown 7209
+#EXTINF:-1,CHAMPION TV2
 https://astatv.karaa.web.id/api/s/7210.m3u8
 
-#EXTINF:-1,Unknown 7210
+#EXTINF:-1,CHAMPION TV
 https://astatv.karaa.web.id/api/s/7211.m3u8
 
-#EXTINF:-1,Unknown 7211
+#EXTINF:-1,BOXING TV
 https://astatv.karaa.web.id/api/s/7212.m3u8
 
-#EXTINF:-1,Unknown 7212
+#EXTINF:-1,SPORT 7212
 https://astatv.karaa.web.id/api/s/7213.m3u8
 
-#EXTINF:-1,Unknown 7213
+#EXTINF:-1,T TV TALENT
 https://astatv.karaa.web.id/api/s/7214.m3u8
 
-#EXTINF:-1,Unknown 7214
+#EXTINF:-1,UTALS SPORT
 https://astatv.karaa.web.id/api/s/7215.m3u8
 
 #EXTINF:-1,Unknown 7216
 https://astatv.karaa.web.id/api/s/7217.m3u8
 
-#EXTINF:-1,Unknown 7217
+#EXTINF:-1,TENNIS 2
 https://astatv.karaa.web.id/api/s/7218.m3u8
 
 #EXTINF:-1,Unknown 7218
 https://astatv.karaa.web.id/api/s/7219.m3u8
 
-#EXTINF:-1,Unknown 7219
+#EXTINF:-1,TRACE SPORT STARS
 https://astatv.karaa.web.id/api/s/7220.m3u8
 
 #EXTINF:-1,Unknown 7220
 https://astatv.karaa.web.id/api/s/7221.m3u8
 
-#EXTINF:-1,Unknown 7221
+#EXTINF:-1,TSN SPORT
 https://astatv.karaa.web.id/api/s/7222.m3u8
 
 #EXTINF:-1,Unknown 7222
@@ -4568,10 +4574,10 @@ https://astatv.karaa.web.id/api/s/7223.m3u8
 #EXTINF:-1,Unknown 7223
 https://astatv.karaa.web.id/api/s/7224.m3u8
 
-#EXTINF:-1,Unknown 7224
+#EXTINF:-1,TVR SPORT
 https://astatv.karaa.web.id/api/s/7225.m3u8
 
-#EXTINF:-1,Unknown 7225
+#EXTINF:-1,TYC SPORT
 https://astatv.karaa.web.id/api/s/7226.m3u8
 
 #EXTINF:-1,Unknown 7226
@@ -4580,16 +4586,16 @@ https://astatv.karaa.web.id/api/s/7227.m3u8
 #EXTINF:-1,Unknown 7227
 https://astatv.karaa.web.id/api/s/7228.m3u8
 
-#EXTINF:-1,Unknown 7228
+#EXTINF:-1,WILLOW SPORT
 https://astatv.karaa.web.id/api/s/7229.m3u8
 
-#EXTINF:-1,Unknown 7230
+#EXTINF:-1,SPORT 7230
 https://astatv.karaa.web.id/api/s/7231.m3u8
 
-#EXTINF:-1,Unknown 7231
+#EXTINF:-1,DUB WORLD
 https://astatv.karaa.web.id/api/s/7232.m3u8
 
-#EXTINF:-1,Unknown 7232
+#EXTINF:-1,SPORT2
 https://astatv.karaa.web.id/api/s/7233.m3u8
 
 #EXTINF:-1,Unknown 7233
@@ -4601,10 +4607,10 @@ https://astatv.karaa.web.id/api/s/7235.m3u8
 #EXTINF:-1,Unknown 7235
 https://astatv.karaa.web.id/api/s/7236.m3u8
 
-#EXTINF:-1,Unknown 7236
+#EXTINF:-1,SPORT 2U
 https://astatv.karaa.web.id/api/s/7237.m3u8
 
-#EXTINF:-1,Unknown 7237
+#EXTINF:-1,SPORT OUTDOR
 https://astatv.karaa.web.id/api/s/7238.m3u8
 
 #EXTINF:-1,Unknown 7238
